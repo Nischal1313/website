@@ -77,7 +77,7 @@ img {
     font-weight: 500;
     font-size: clamp(56px, 11.5vw, 168px);
     line-height: 0.88;
-    letter-spacing: -0.055em;
+    letter-spacing: -0.0225em;
     color: #000;
 }
 
