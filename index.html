@@ -3,165 +3,417 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nischal Gautam — Research & Development, embedded systems & IoT.">
+    <meta name="description" content="Nischal Gautam — Research &amp; Development, embedded systems &amp; IoT.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://api.fontshare.com">
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Nischal Gautam</title>
 </head>
 <body>
-<main class="page">
-    <section class="left" aria-label="Profile">
-        <h1 class="name">Nischal Gautam</h1>
-        <div class="profile-text">
-            <p><span class="label">Work</span> -&gt; Research &amp; Development, embedded systems &amp; IoT</p>
-            <p><span class="label">School</span> -&gt; Metropolia UAS, 2027</p>
-            <p><span class="label">Degree Programme</span> -&gt; Degree Programme in Information and Communication Technology</p>
-            <p><span class="label">Specialisations</span> -&gt; Professional Major Smart IoT Systems</p>
+<main id="top">
+    <section class="intro" aria-label="Profile">
+        <div class="intro__inner">
+            <h1 class="name">
+                <span class="hm-line"><span>Nischal</span></span>
+                <span class="hm-line"><span>Gautam</span></span>
+            </h1>
+            <div class="intro__side">
+                <figure class="portrait-wrap">
+                    <img class="portrait" src="photos/snowcv.jpg" alt="Nischal Gautam">
+                </figure>
+                <ul class="intro__meta">
+                    <li>Helsinki, Finland</li>
+                    <li>Bachelors, Metropolia UAS 2027</li>
+                    <li>G.Nischal[@]protonmail.com</li>
+                    <li><a href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                </ul>
+            </div>
         </div>
-        <img class="portrait" src="photos/snowcv.jpg" alt="Nischal Gautam">
     </section>
 
-    <div class="divider" aria-hidden="true"></div>
+    <section class="statement" aria-label="Work, school and specialisations">
+        <div class="statement__inner">
+            <div class="statement__text" data-word-reveal>
+                <p><span class="label">Work</span> - Research &amp; Development, embedded systems &amp; IoT</p>
+                <p><span class="label">School</span> - Metropolia UAS, 2027</p>
+                <p><span class="label">Degree Programme</span> - Degree Programme in Information and Communication Technology</p>
+                <p><span class="label">Specialisations</span> - Professional Major Smart IoT Systems</p>
+            </div>
+        </div>
+    </section>
 
-    <div class="center-toggles" aria-hidden="true">
-        <div class="tri-toggle tri-toggle-down"></div>
-        <div class="tri-toggle tri-toggle-up"></div>
-    </div>
-
-    <section class="right" aria-label="Skills and selected work">
-        <div class="right-content">
-            <section class="panel panel-skills is-closed" data-label="skills">
-                <div class="frost" aria-hidden="true"></div>
-                <div class="panel-head">
-                    <h2 class="display">skills</h2>
-                </div>
-                <div class="panel-body">
-                    <div class="skills-grid">
-                        <div class="skills-box">
-                            <h3>toolbox</h3>
-                            <p class="muted">Languages and tools I am familiar and comfortable with after using them on my projects</p>
-                            <ul>
-                                <li>C &amp; C++</li>
-                                <li>Embedded systems and IoT</li>
-                                <li>Qt &amp; QML</li>
-                                <li>Testing and Automation</li>
-                                <li>Deployment</li>
-                                <li>Linux &amp; Yocto Project</li>
-                            </ul>
+    <section class="lr rv" id="combined" data-lr>
+        <div class="lr__inner">
+            <header class="lr__head">
+                <div class="lr__head-text"><h2 class="lr__heading">Skills &amp; Selected work</h2></div>
+            </header>
+            <div class="lr__grid">
+                <div class="lr__panels">
+                    <article class="lr-panel is-active" data-lr-panel data-key="s1" aria-hidden="false">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Skills</span></div>
+                            <h3 class="lr-panel__title">Skills</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Languages and tools I am familiar and comfortable with after using them on my projects</p>
+                                <ul class="lr-panel__list">
+                                    <li>C &amp; C++</li>
+                                    <li>Embedded systems and IoT</li>
+                                    <li>Qt &amp; QML</li>
+                                    <li>Testing and Automation</li>
+                                    <li>Deployment</li>
+                                    <li>Linux &amp; Yocto Project</li>
+                                </ul>
+                                <p class="lr-panel__summary lr-panel__summary--next">Things I am currently learning and doing through projects</p>
+                                <ul class="lr-panel__list">
+                                    <li>Product design</li>
+                                    <li>Smart Jump Rope</li>
+                                    <li>International Sensor Development</li>
+                                    <li>Full Stack development</li>
+                                </ul>
+                            </div>
                         </div>
-                        <div class="skills-box">
-                            <h3>currently learning</h3>
-                            <p class="muted">Things I am currently learning and doing through projects</p>
-                            <ul>
-                                <li>Product design</li>
-                                <li>Smart Jump Rope</li>
-                                <li>International Sensor Development</li>
-                                <li>Full Stack development</li>
-                            </ul>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w1" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">International Sensor Development</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Device integration, validation &amp; Robot Framework test automation</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
-                    </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w2" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Smart Jump Rope – Health Tech Product</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">End-to-end IoT fitness product: firmware, sensors &amp; system design</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/amaan-11/smartjumprope" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w3" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Embedded Greenhouse Controller (FreeRTOS)</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Ventilation &amp; CO₂ control with Modbus, cloud and local config on Pico</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313/GreenHouseProject" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w4" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Machine Learning &amp; Data Analysis</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Statistical analysis, probability, image classification &amp; market trends</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w5" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Linux Servers &amp; Databases</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Linux environments, server configuration &amp; database-backed apps</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w6" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Lentäen Karkuteillä – Web Game</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Full-stack web game evolved from a terminal app, airport database logic</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Hetahar/Projekti2" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w7" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Garage Door &amp; Pill Dispenser Systems</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Embedded systems with local and remote control, reliability focused</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313/GarageDoorProject" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w8" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Metropolia Health Tech Hackathon</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Solo health tech project under time constraints — 2nd place overall</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313/HealthTechHackathon" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w9" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Heart Rate Monitoring Device</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Embedded heart-rate acquisition, signal processing &amp; cloud analysis</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w10" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Robotics Project – Control &amp; Assembly</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Robot assembly, soldering and embedded control with PS4 controller</p>
+                            </div>
+                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
+                        </div>
+                    </article>
                 </div>
-            </section>
-
-            <section class="panel panel-work is-closed" data-label="selected work">
-                <div class="frost" aria-hidden="true"></div>
-                <div class="panel-head">
-                    <h2 class="display">Selected work</h2>
-                </div>
-                <div class="panel-body">
-                    <ul class="work-grid">
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313">
-                                <h3>International Sensor Development</h3>
-                                <p class="muted">Device integration, validation &amp; Robot Framework test automation · ongoing</p>
+                <div class="lr__list-wrap">
+                    <ul class="lr__list" data-lr-list>
+                        <li class="lr-item is-active" data-lr-item data-key="s1">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Skills</span>
+                                <span class="lr-item__title">Skills</span>
+                                <span class="lr-item__summary">Languages and tools I am familiar and comfortable with after using them on my projects</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w1">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">International Sensor Development</span>
+                                <span class="lr-item__summary">Device integration, validation &amp; Robot Framework test automation</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/amaan-11/smartjumprope">
-                                <h3>Smart Jump Rope – Health Tech Product</h3>
-                                <p class="muted">End-to-end IoT fitness product: firmware, sensors &amp; system design · ongoing</p>
+                        <li class="lr-item" data-lr-item data-key="w2">
+                            <a class="lr-item__link" href="https://github.com/amaan-11/smartjumprope" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Smart Jump Rope – Health Tech Product</span>
+                                <span class="lr-item__summary">End-to-end IoT fitness product: firmware, sensors &amp; system design</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313/GreenHouseProject">
-                                <h3>Embedded Greenhouse Controller (FreeRTOS)</h3>
-                                <p class="muted">Ventilation &amp; CO₂ control with Modbus, cloud and local config on Pico</p>
+                        <li class="lr-item" data-lr-item data-key="w3">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313/GreenHouseProject" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Embedded Greenhouse Controller (FreeRTOS)</span>
+                                <span class="lr-item__summary">Ventilation &amp; CO₂ control with Modbus, cloud and local config on Pico</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313">
-                                <h3>Machine Learning &amp; Data Analysis</h3>
-                                <p class="muted">Statistical analysis, probability, image classification &amp; market trends</p>
+                        <li class="lr-item" data-lr-item data-key="w4">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Machine Learning &amp; Data Analysis</span>
+                                <span class="lr-item__summary">Statistical analysis, probability, image classification &amp; market trends</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313">
-                                <h3>Linux Servers &amp; Databases</h3>
-                                <p class="muted">Linux environments, server configuration &amp; database-backed apps</p>
+                        <li class="lr-item" data-lr-item data-key="w5">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Linux Servers &amp; Databases</span>
+                                <span class="lr-item__summary">Linux environments, server configuration &amp; database-backed apps</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Hetahar/Projekti2">
-                                <h3>Lentäen Karkuteillä – Web Game</h3>
-                                <p class="muted">Full-stack web game evolved from a terminal app, airport database logic</p>
+                        <li class="lr-item" data-lr-item data-key="w6">
+                            <a class="lr-item__link" href="https://github.com/Hetahar/Projekti2" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Lentäen Karkuteillä – Web Game</span>
+                                <span class="lr-item__summary">Full-stack web game evolved from a terminal app, airport database logic</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313/GarageDoorProject">
-                                <h3>Garage Door &amp; Pill Dispenser Systems</h3>
-                                <p class="muted">Embedded systems with local and remote control, reliability focused</p>
+                        <li class="lr-item" data-lr-item data-key="w7">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313/GarageDoorProject" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Garage Door &amp; Pill Dispenser Systems</span>
+                                <span class="lr-item__summary">Embedded systems with local and remote control, reliability focused</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313/HealthTechHackathon">
-                                <h3>Metropolia Health Tech Hackathon</h3>
-                                <p class="muted">Solo health tech project under time constraints — 2nd place overall</p>
+                        <li class="lr-item" data-lr-item data-key="w8">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313/HealthTechHackathon" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Metropolia Health Tech Hackathon</span>
+                                <span class="lr-item__summary">Solo health tech project under time constraints — 2nd place overall</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313">
-                                <h3>Heart Rate Monitoring Device</h3>
-                                <p class="muted">Embedded heart-rate acquisition, signal processing &amp; cloud analysis</p>
+                        <li class="lr-item" data-lr-item data-key="w9">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Heart Rate Monitoring Device</span>
+                                <span class="lr-item__summary">Embedded heart-rate acquisition, signal processing &amp; cloud analysis</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
-                        <li>
-                            <a class="work-item" target="_blank" rel="noopener noreferrer" href="https://github.com/Nischal1313">
-                                <h3>Robotics Project – Control &amp; Assembly</h3>
-                                <p class="muted">Robot assembly, soldering and embedded control with PS4 controller</p>
+                        <li class="lr-item" data-lr-item data-key="w10">
+                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Robotics Project – Control &amp; Assembly</span>
+                                <span class="lr-item__summary">Robot assembly, soldering and embedded control with PS4 controller</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
                             </a>
                         </li>
                     </ul>
                 </div>
-            </section>
+            </div>
         </div>
     </section>
-
-    <footer class="footer">
-        <span>Bachelors, Metropolia UAS 2027</span>
-        <span>G.Nischal[@]protonmail.com</span>
-        <a href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    </footer>
 </main>
 
+<footer class="footer">
+    <span>Bachelors, Metropolia UAS 2027</span>
+    <span>G.Nischal[@]protonmail.com</span>
+    <a href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</footer>
+
 <script>
-    const page = document.querySelector('.page');
-    const left = document.querySelector('.left');
-    const right = document.querySelector('.right');
-    const panels = document.querySelectorAll('.panel');
+    (function () {
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduceMotion) document.documentElement.classList.add('hm-motion');
 
-    function setAll(open) {
-        page.classList.toggle('is-open', open);
-        panels.forEach((panel) => {
-            panel.classList.toggle('is-open', open);
-            panel.classList.toggle('is-closed', !open);
+        function initRevealWords(root) {
+            var words = [];
+            var lines = root.querySelectorAll('p');
+            lines.forEach(function (line) {
+                Array.prototype.slice.call(line.childNodes).forEach(function (node) {
+                    if (node.nodeType === 3) {
+                        var frag = document.createDocumentFragment();
+                        node.textContent.split(/(\s+)/).forEach(function (part) {
+                            if (!part) return;
+                            if (/^\s+$/.test(part)) {
+                                frag.appendChild(document.createTextNode(part));
+                                return;
+                            }
+                            var span = document.createElement('span');
+                            span.className = 'hm-w';
+                            span.textContent = part;
+                            frag.appendChild(span);
+                            words.push(span);
+                        });
+                        line.replaceChild(frag, node);
+                    }
+                });
+            });
+
+            if (reduceMotion) {
+                words.forEach(function (w) { w.classList.add('is-on'); });
+                return;
+            }
+
+            function update() {
+                var rect = root.getBoundingClientRect();
+                var vh = window.innerHeight;
+                var start = vh * 0.85;
+                var end = vh * 0.35;
+                var progress = (start - rect.top) / (start - end);
+                progress = Math.max(0, Math.min(1, progress));
+                var count = Math.round(progress * words.length);
+                words.forEach(function (w, i) {
+                    w.classList.toggle('is-on', i < count);
+                });
+            }
+
+            window.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+            update();
+        }
+
+        document.querySelectorAll('[data-word-reveal]').forEach(initRevealWords);
+
+        var revealIO = 'IntersectionObserver' in window
+            ? new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-in');
+                        revealIO.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08 })
+            : null;
+
+        document.querySelectorAll('.rv').forEach(function (el) {
+            if (reduceMotion || !revealIO) {
+                el.classList.add('is-in');
+            } else {
+                revealIO.observe(el);
+            }
         });
-    }
 
-    left.addEventListener('mouseenter', () => setAll(false));
-    right.addEventListener('mouseenter', () => setAll(true));
-    right.addEventListener('mousemove', () => setAll(true));
+        document.querySelectorAll('[data-lr]').forEach(function (root) {
+            var items = Array.prototype.slice.call(root.querySelectorAll('[data-lr-item]'));
+            var panels = Array.prototype.slice.call(root.querySelectorAll('[data-lr-panel]'));
+
+            function activate(key) {
+                items.forEach(function (item) {
+                    item.classList.toggle('is-active', item.getAttribute('data-key') === key);
+                });
+                panels.forEach(function (panel) {
+                    var on = panel.getAttribute('data-key') === key;
+                    panel.classList.toggle('is-active', on);
+                    panel.setAttribute('aria-hidden', on ? 'false' : 'true');
+                });
+            }
+
+            items.forEach(function (item) {
+                var key = item.getAttribute('data-key');
+                var trigger = item.querySelector('.lr-item__link');
+                if (!trigger) return;
+                trigger.addEventListener('mouseenter', function () { activate(key); });
+                trigger.addEventListener('focus', function () { activate(key); });
+                trigger.addEventListener('click', function () {
+                    if (trigger.tagName === 'BUTTON') activate(key);
+                });
+            });
+        });
+    })();
 </script>
 </body>
 </html>
