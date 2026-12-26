@@ -70,6 +70,8 @@ img {
     grid-column: 1;
     grid-row: 1;
     align-self: end;
+    position: relative;
+    top: 0.07em;
     margin: 0 0 0 -0.05em;
     font-family: var(--font-sans);
     font-weight: 500;
@@ -155,14 +157,13 @@ img {
 }
 
 .statement {
-    padding: clamp(72px, 9vw, 150px) 0 clamp(80px, 10vw, 160px);
+    padding: clamp(72px, 9vw, 150px) var(--gutter) clamp(80px, 10vw, 160px);
     border-bottom: 1px solid var(--line);
 }
 
 .statement__inner {
     max-width: 1696px;
     margin: 0 auto;
-    padding: 0 var(--gutter);
 }
 
 .statement__text {
@@ -230,13 +231,12 @@ html.hm-motion .rv.is-in,
 .lr {
     background: transparent;
     color: var(--ink);
-    padding: clamp(72px, 9vw, 140px) 0;
+    padding: clamp(72px, 9vw, 140px) var(--gutter);
 }
 
 .lr__inner {
     max-width: 1696px;
     margin: 0 auto;
-    padding-inline: var(--gutter);
 }
 
 .lr [hidden] {
@@ -568,10 +568,6 @@ html.hm-motion .rv.is-in,
 }
 
 .footer {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 28px;
     padding: 24px var(--gutter);
     border-top: 1px solid var(--line);
     background: transparent;
@@ -579,6 +575,15 @@ html.hm-motion .rv.is-in,
     font-family: var(--font-sans);
     font-size: 13.5px;
     font-weight: 500;
+}
+
+.footer__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 28px;
+    max-width: 1696px;
+    margin: 0 auto;
 }
 
 .footer a {
@@ -638,8 +643,8 @@ html.hm-motion .rv.is-in,
         grid-row: 3;
     }
 
-    .lr__inner,
-    .statement__inner {
+    .lr,
+    .statement {
         padding-inline: 20px;
     }
 
