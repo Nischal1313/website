@@ -79,7 +79,6 @@ img {
     line-height: 0.88;
     letter-spacing: -0.0225em;
     color: #000;
-    text-transform: uppercase;
 }
 
 .hm-line {
@@ -91,10 +90,6 @@ img {
 
 .hm-line > span {
     display: block;
-}
-
-.hm-line:first-child > span {
-    letter-spacing: -0.0315em;
 }
 
 .hm-motion .intro .hm-line > span {
