@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
     <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261227">
+    <link rel="stylesheet" href="style.css?v=20261228e">
     <title>Nischal Gautam</title>
 </head>
 <body>
@@ -56,31 +56,24 @@
                             <div class="lr-panel__detail">
                                 <p class="lr-panel__summary">Languages and tools I am familiar and comfortable with after using them on my projects</p>
                                 <ul class="lr-panel__list">
-                                    <li>C &amp; C++</li>
                                     <li>Embedded systems and IoT</li>
+                                    <li>C, C++, Python &amp; Rust</li>
                                     <li>RTOS, FreeRTOS, ESP32 &amp; ESP-IDF</li>
                                     <li>Bootloaders, secure boot &amp; OTA updates</li>
+                                    <li>Cyber Resilience Act security preparation</li>
                                     <li>BLE, Matter, Homey, SmartThings, LoRa &amp; LoRaWAN</li>
+                                    <li>Simplicity Studio</li>
                                     <li>Sensors &amp; sensor physics</li>
+                                    <li>Testing and Automation</li>
                                     <li>Qt &amp; QML</li>
                                     <li>Mobile apps</li>
-                                    <li>Simplicity Studio</li>
-                                    <li>Testing and Automation: replaced a slow, manual BLE and OTA test bench in a mobile app with an ESP32 tester that gives green/red results, makes OTA pushes simple for non-technical colleagues and lets testers add or remove tests to fit their needs</li>
-                                    <li>Git &amp; Deployment</li>
-                                    <li>Cyber Resilience Act security preparation</li>
-                                    <li>Product compliance data (RoHS, REACH, CAS)</li>
-                                    <li>Data extraction and automation (PDF, BOM, Excel)</li>
+                                    <li>Optimisation (MILP &amp; MPC)</li>
                                     <li>Statistics &amp; basic machine learning</li>
                                     <li>Data visualisation</li>
-                                    <li>Optimisation (MILP &amp; MPC)</li>
+                                    <li>Product compliance data (RoHS, REACH, CAS)</li>
+                                    <li>Data extraction and automation (PDF, BOM, Excel)</li>
                                     <li>Web and end-user app design</li>
-                                </ul>
-                                <p class="lr-panel__summary lr-panel__summary--next">Things I am currently learning and doing through projects</p>
-                                <ul class="lr-panel__list">
-                                    <li>Product design</li>
-                                    <li>Matter smart-home protocol</li>
-                                    <li>Rust</li>
-                                    <li>Full Stack development</li>
+                                    <li>Git &amp; Deployment</li>
                                 </ul>
                             </div>
                         </div>
@@ -90,7 +83,7 @@
                             <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Ongoing / Thesis</span></div>
                             <h3 class="lr-panel__title">Bachelor's Thesis – Minimising Household Electricity Bills</h3>
                             <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Mixed-integer optimisation (MILP) with rolling-horizon model-predictive control (MPC), using spot prices, tariffs, weather, solar and meter data to schedule household heating, water boiler and EV charging. 2027</p>
+                                <p class="lr-panel__summary">Mixed-integer optimisation (MILP) with rolling-horizon model-predictive control (MPC), using spot prices, tariffs, weather, solar and meter data to schedule household heating, water boiler and EV charging. [2027]</p>
                             </div>
                         </div>
                     </article>
@@ -202,6 +195,53 @@
                             </div>
                         </div>
                     </article>
+                    <article class="lr-panel" data-lr-panel data-key="w11" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Product Compliance Automation – RoHS, REACH &amp; BVB CAS Data</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Two AI-assisted tools that take a product BOM (Excel/CSV, including indented sub-BOMs) and automate the manual compliance lookups behind component and material declarations</p>
+                                <ul class="lr-panel__list">
+                                    <li>RoHS &amp; REACH checklist: for every part, finds the manufacturer's own public declaration and links it. Each part gets a status of found for the part, found for the product group, missing, or unverified</li>
+                                    <li>Ask-the-manufacturer list: parts with no public declaration go into a separate list of manufacturers to contact</li>
+                                    <li>BVB CAS material sheet: builds a material sheet for the Swedish Byggvarubedomningen (BVB) assessment, with a CAS number and a source link for each substance, and an x where no CAS was found</li>
+                                    <li>Only manufacturer-official, public documents count, and no source links are invented. RoHS and REACH are tracked separately</li>
+                                    <li>Reuses earlier lookups from local caches of known manufacturers and materials, so repeated runs get faster</li>
+                                    <li>Tested on real devices' component lists and compared side by side across repeated runs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w9" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Embedded Feature Development &amp; Automated Device Testing</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Added new operating modes to the firmware of a Bluetooth Low Energy consumer device, then proved they behave correctly without going through the user interface</p>
+                                <ul class="lr-panel__list">
+                                    <li>Implemented the new modes in embedded C, including their settings, value limits and rules for which existing options they disable</li>
+                                    <li>Built a simulation variant of the firmware that exposes an authenticated test interface, so tests can drive sensor and output state and fast-forward time instead of waiting for real conditions</li>
+                                    <li>Wrote an ESP32-S3 (ESP-IDF, BLE central) test suite with automated checks for settings, limits, output behaviour and persistence across reboots</li>
+                                    <li>Results are produced as structured data that a host script scores, so a run gives a clear pass or fail</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="w10" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
+                            <h3 class="lr-panel__title">Securing Over-the-Air Updates for Connected Devices (Cyber Resilience Act)</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Part of preparing connected products for the EU Cyber Resilience Act: I assessed an existing update mechanism and designed a replacement</p>
+                                <ul class="lr-panel__list">
+                                    <li>Found that the existing vendor-provided update path had no authentication or encryption and could leave a device unrecoverable if interrupted</li>
+                                    <li>Measured the real flash budget on the target microcontroller and showed which compression approaches let a staged update image fit</li>
+                                    <li>Planned an application-level update path that requires paired, encrypted connections, stages the image first and swaps it in atomically, so a failed update leaves the working firmware in place</li>
+                                    <li>Wrote the interrupted-update and unauthorised-second-device test plan to verify the result</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
                 </div>
                 <div class="lr__list-wrap">
                     <ul class="lr__list" data-lr-list>
@@ -210,87 +250,6 @@
                                 <span class="lr-item__meta">Skills</span>
                                 <span class="lr-item__title">Skills</span>
                                 <span class="lr-item__summary">Languages and tools I am familiar and comfortable with after using them on my projects</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="o1">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Ongoing / Thesis</span>
-                                <span class="lr-item__title">Bachelor's Thesis – Minimising Household Electricity Bills</span>
-                                <span class="lr-item__summary">MILP and rolling-horizon MPC scheduling from prices, tariffs, weather, solar and meter data. 2027</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="o2">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Ongoing</span>
-                                <span class="lr-item__title">Household Electricity Planner – Web App</span>
-                                <span class="lr-item__summary">FastAPI app with MILP/MPC planning, data adapters and buying what-ifs (work in progress)</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w1">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">International Sensor Development</span>
-                                <span class="lr-item__summary">Device integration, validation &amp; Robot Framework test automation</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w2">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Smart Jump Rope – Health Tech Product</span>
-                                <span class="lr-item__summary">End-to-end IoT fitness product: firmware, sensors &amp; system design</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w3">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Embedded Projects [School] &amp; Hackathon Work</span>
-                                <span class="lr-item__summary">Greenhouse controller, garage door &amp; pill dispenser, heart rate monitor and the 2nd-place health tech hackathon</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w4">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Python, Data Analytics &amp; Machine Learning [School]</span>
-                                <span class="lr-item__summary">Statistics, neural networks without frameworks, data structures and algorithms</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </button>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w5">
-                            <button type="button" class="lr-item__link">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Qt: C++, QML &amp; Embedded UIs [School]</span>
-                                <span class="lr-item__summary">QML user interfaces connected to a C++ backend, networking, databases and QtTest</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
                             </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w7">
@@ -298,10 +257,20 @@
                                 <span class="lr-item__meta">Selected work</span>
                                 <span class="lr-item__title">Innovation Project [Metropolia UAS + Legrand Finland]</span>
                                 <span class="lr-item__summary">ESP32-S3 bridge, custom Matter cluster and SmartThings Edge driver</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w10">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Securing Over-the-Air Updates for Connected Devices (Cyber Resilience Act)</span>
+                                <span class="lr-item__summary">Analysed and planned a more secure, failure-tolerant firmware update path for a connected product ahead of EU regulation</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w9">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Embedded Feature Development &amp; Automated Device Testing</span>
+                                <span class="lr-item__summary">Extended a connected heating-control product with new operating modes, and built a hardware-in-the-loop test rig to verify them</span>
                             </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w8">
@@ -309,10 +278,62 @@
                                 <span class="lr-item__meta">Selected work</span>
                                 <span class="lr-item__title">BLE &amp; OTA Test Bench</span>
                                 <span class="lr-item__summary">ESP32-S3 tester with green/red results and simple OTA pushes</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w11">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Product Compliance Automation – RoHS, REACH &amp; BVB CAS Data</span>
+                                <span class="lr-item__summary">Tools that turn a BOM into RoHS/REACH declaration checklists and BVB-ready CAS material sheets, tested on real devices</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w1">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">International Sensor Development</span>
+                                <span class="lr-item__summary">Device integration, validation &amp; Robot Framework test automation</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="o1">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Ongoing / Thesis</span>
+                                <span class="lr-item__title">Bachelor's Thesis – Minimising Household Electricity Bills</span>
+                                <span class="lr-item__summary">MILP and rolling-horizon MPC scheduling from prices, tariffs, weather, solar and meter data. [2027]</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="o2">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Ongoing</span>
+                                <span class="lr-item__title">Household Electricity Planner – Web App</span>
+                                <span class="lr-item__summary">FastAPI app with MILP/MPC planning, data adapters and buying what-ifs (work in progress)</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w2">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Smart Jump Rope – Health Tech Product</span>
+                                <span class="lr-item__summary">End-to-end IoT fitness product: firmware, sensors &amp; system design</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w3">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Embedded Projects [School] &amp; Hackathon Work</span>
+                                <span class="lr-item__summary">Greenhouse controller, garage door &amp; pill dispenser, heart rate monitor and the 2nd-place health tech hackathon</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w4">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Python, Data Analytics &amp; Machine Learning [School]</span>
+                                <span class="lr-item__summary">Statistics, neural networks without frameworks, data structures and algorithms</span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="w5">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Selected work</span>
+                                <span class="lr-item__title">Qt: C++, QML &amp; Embedded UIs [School]</span>
+                                <span class="lr-item__summary">QML user interfaces connected to a C++ backend, networking, databases and QtTest</span>
                             </button>
                         </li>
                     </ul>
@@ -396,32 +417,269 @@
             }
         });
 
-        document.querySelectorAll('[data-lr]').forEach(function (root) {
+        var CELL = 15;
+        var rootEl = document.documentElement;
+        var lerpEase = 'cubic-bezier(0.4, 0, 0.2, 1)';
+        var lrControllers = [];
+
+        function gridExtra(size) {
+            var r = size % CELL;
+            if (r < 0.01 || CELL - r < 0.01) return 0;
+            return CELL - r;
+        }
+
+        function snapUp(size) {
+            return Math.ceil((size - 0.01) / CELL) * CELL;
+        }
+
+        function layoutTop(el) {
+            var top = 0;
+            while (el) {
+                var parent = el.offsetParent;
+                if (!parent) {
+                    top += el.getBoundingClientRect().top + window.scrollY;
+                    break;
+                }
+                top += el.getBoundingClientRect().top - parent.getBoundingClientRect().top;
+                el = parent;
+            }
+            return top;
+        }
+
+        function applyGridFrame() {
+            var vw = rootEl.clientWidth;
+            var totalCells = Math.floor(vw / CELL);
+            var gutterCells = vw >= 750 ? 3 : 2;
+            var cells = Math.min(113, totalCells - gutterCells * 2);
+            if (cells < 4) cells = Math.max(1, totalCells);
+            var frameW = cells * CELL;
+            var free = vw - frameW;
+            var leftCells = Math.max(0, Math.round((free / 2) / CELL));
+            if (leftCells * CELL + frameW > vw) {
+                leftCells = Math.floor(Math.max(0, free) / CELL);
+            }
+            rootEl.style.setProperty('--frame-w', frameW + 'px');
+            rootEl.style.setProperty('--frame-l', (leftCells * CELL) + 'px');
+
+            var desktop = vw >= 750;
+            var desired = desktop ? vw * 0.26 : vw * 0.62;
+            desired = Math.max(desktop ? 240 : 180, Math.min(desktop ? 360 : 240, desired));
+            var photoW = Math.round(desired / (4 * CELL)) * (4 * CELL);
+            photoW = Math.max(4 * CELL, photoW);
+            while (photoW > frameW && photoW > 4 * CELL) photoW -= 4 * CELL;
+            rootEl.style.setProperty('--photo-w', photoW + 'px');
+
+            var remCells = cells - 3;
+            if (remCells >= 2) {
+                var leftCols = Math.floor(remCells / 2);
+                var rightCols = remCells - leftCols;
+                rootEl.style.setProperty('--lr-col-left', (leftCols * CELL) + 'px');
+                rootEl.style.setProperty('--lr-col-right', (rightCols * CELL) + 'px');
+            }
+
+            rootEl.classList.add('is-grid-snapped');
+        }
+
+        function snapBlockBottom(el, prop) {
+            if (!el) return;
+            el.style.setProperty(prop, '0px');
+            var extra = gridExtra(el.getBoundingClientRect().height);
+            el.style.setProperty(prop, extra + 'px');
+        }
+
+        function snapPanelRules(panel) {
+            var detail = panel.querySelector('.lr-panel__detail');
+            if (!detail) return;
+            detail.style.setProperty('--detail-snap', '0px');
+            var nexts = Array.prototype.slice.call(panel.querySelectorAll('.lr-panel__summary--next'));
+            nexts.forEach(function (el) { el.style.setProperty('--next-snap', '0px'); });
+
+            var detailTop = layoutTop(detail);
+            detail.style.setProperty('--detail-snap', gridExtra(detailTop) + 'px');
+
+            nexts.forEach(function (el) {
+                el.style.setProperty('--next-snap', gridExtra(layoutTop(el)) + 'px');
+            });
+        }
+
+        function runGridSnap() {
+            rootEl.classList.add('is-snap-updating');
+            applyGridFrame();
+
+            snapBlockBottom(document.querySelector('.intro'), '--intro-snap');
+            snapBlockBottom(document.querySelector('.statement'), '--statement-snap');
+
+            var head = document.querySelector('.lr__head');
+            if (head) {
+                rootEl.style.setProperty('--head-snap', '0px');
+                rootEl.style.setProperty('--head-snap', gridExtra(head.getBoundingClientRect().height) + 'px');
+            }
+
+            document.querySelectorAll('[data-lr-item]').forEach(function (item) {
+                item.style.setProperty('--row-pad', '0px');
+                item.style.setProperty('--row-pad', gridExtra(item.getBoundingClientRect().height) + 'px');
+            });
+
+            document.querySelectorAll('[data-lr-panel]').forEach(snapPanelRules);
+
+            lrControllers.forEach(function (controller) {
+                controller.refreshHeight();
+            });
+
+            void rootEl.offsetWidth;
+            rootEl.classList.remove('is-snap-updating');
+        }
+
+        function initLr(root) {
+            var panelsEl = root.querySelector('.lr__panels');
             var items = Array.prototype.slice.call(root.querySelectorAll('[data-lr-item]'));
             var panels = Array.prototype.slice.call(root.querySelectorAll('[data-lr-panel]'));
+            if (!panelsEl || !items.length || !panels.length) return;
 
-            function activate(key) {
+            var currentPanel = panels.filter(function (panel) {
+                return panel.classList.contains('is-active');
+            })[0] || panels[0];
+            var currentItem = items.filter(function (item) {
+                return item.getAttribute('data-key') === currentPanel.getAttribute('data-key');
+            })[0] || items[0];
+            var currentIndex = items.indexOf(currentItem);
+
+            function bodyOf(panel) {
+                return panel.querySelector('.lr-panel__body');
+            }
+
+            function cancelAnimations(el) {
+                if (!el) return;
+                el.getAnimations().forEach(function (animation) { animation.cancel(); });
+            }
+
+            function visualTransform(el) {
+                var transform = getComputedStyle(el).transform;
+                return transform === 'none' ? 'translateY(0px)' : transform;
+            }
+
+            function clearLeaving(panel) {
+                cancelAnimations(panel);
+                panel.classList.remove('is-active', 'is-leaving');
+                panel.setAttribute('aria-hidden', 'true');
+            }
+
+            function panelHeight(panel) {
+                return snapUp(bodyOf(panel).getBoundingClientRect().height);
+            }
+
+            function moveTo(key) {
+                var nextItem = items.filter(function (item) {
+                    return item.getAttribute('data-key') === key;
+                })[0];
+                var nextPanel = panels.filter(function (panel) {
+                    return panel.getAttribute('data-key') === key;
+                })[0];
+                if (!nextItem || !nextPanel || nextPanel === currentPanel) return;
+
+                var prevPanel = currentPanel;
+                var nextIndex = items.indexOf(nextItem);
+                var dir = nextIndex >= currentIndex ? 1 : -1;
+
+                var prevTransform = visualTransform(prevPanel);
+                var nextWasVisible = nextPanel.classList.contains('is-leaving');
+                var nextTransform = nextWasVisible ? visualTransform(nextPanel) : null;
+
+                panels.forEach(function (panel) {
+                    if (panel !== prevPanel && panel !== nextPanel) clearLeaving(panel);
+                });
+                cancelAnimations(prevPanel);
+                cancelAnimations(nextPanel);
+
                 items.forEach(function (item) {
-                    item.classList.toggle('is-active', item.getAttribute('data-key') === key);
+                    item.classList.toggle('is-active', item === nextItem);
                 });
                 panels.forEach(function (panel) {
-                    var on = panel.getAttribute('data-key') === key;
-                    panel.classList.toggle('is-active', on);
-                    panel.setAttribute('aria-hidden', on ? 'false' : 'true');
+                    panel.classList.toggle('is-active', panel === nextPanel);
+                    panel.classList.toggle('is-leaving', panel === prevPanel);
+                    panel.setAttribute('aria-hidden', panel === nextPanel ? 'false' : 'true');
                 });
+
+                var fromHeight = parseFloat(getComputedStyle(panelsEl).height) || panelHeight(prevPanel);
+                var toHeight = panelHeight(nextPanel);
+                panelsEl.style.height = toHeight + 'px';
+
+                currentPanel = nextPanel;
+                currentIndex = nextIndex;
+
+                if (reduceMotion || typeof prevPanel.animate !== 'function') {
+                    clearLeaving(prevPanel);
+                    return;
+                }
+
+                var distance = dir > 0 ? fromHeight : toHeight;
+                var duration = 650;
+                var exit = prevPanel.animate([
+                    { transform: prevTransform },
+                    { transform: 'translateY(' + (-dir * distance) + 'px)' }
+                ], { duration: duration, easing: lerpEase, fill: 'forwards' });
+                exit.finished.then(function () {
+                    if (prevPanel.classList.contains('is-leaving')) {
+                        prevPanel.classList.remove('is-leaving');
+                    }
+                    exit.cancel();
+                }, function () {});
+
+                var enterFrom = nextTransform || 'translateY(' + (dir * distance) + 'px)';
+                nextPanel.animate([
+                    { transform: enterFrom },
+                    { transform: 'translateY(0px)' }
+                ], { duration: duration, easing: lerpEase, fill: 'backwards' });
             }
+
+            panelsEl.style.height = panelHeight(currentPanel) + 'px';
 
             items.forEach(function (item) {
                 var key = item.getAttribute('data-key');
                 var trigger = item.querySelector('.lr-item__link');
                 if (!trigger) return;
-                trigger.addEventListener('mouseenter', function () { activate(key); });
-                trigger.addEventListener('focus', function () { activate(key); });
+                var hoverTimer = 0;
+                trigger.addEventListener('mouseenter', function () {
+                    clearTimeout(hoverTimer);
+                    hoverTimer = setTimeout(function () { moveTo(key); }, 70);
+                });
+                trigger.addEventListener('mouseleave', function () {
+                    clearTimeout(hoverTimer);
+                });
+                trigger.addEventListener('focus', function () {
+                    clearTimeout(hoverTimer);
+                    moveTo(key);
+                });
                 trigger.addEventListener('click', function () {
-                    if (trigger.tagName === 'BUTTON') activate(key);
+                    clearTimeout(hoverTimer);
+                    if (trigger.tagName === 'BUTTON') moveTo(key);
                 });
             });
-        });
+
+            lrControllers.push({
+                refreshHeight: function () {
+                    panelsEl.style.height = panelHeight(currentPanel) + 'px';
+                }
+            });
+        }
+
+        document.querySelectorAll('[data-lr]').forEach(initLr);
+        runGridSnap();
+        rootEl.classList.add('is-box-ready');
+
+        var snapFrame = 0;
+        function scheduleGridSnap() {
+            if (snapFrame) cancelAnimationFrame(snapFrame);
+            snapFrame = requestAnimationFrame(function () {
+                snapFrame = 0;
+                runGridSnap();
+            });
+        }
+
+        window.addEventListener('resize', scheduleGridSnap);
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(scheduleGridSnap);
+        }
     })();
 </script>
 </body>
