@@ -27,7 +27,6 @@
             <ul class="intro__meta">
                 <li>Helsinki, Finland</li>
                 <li>G.Nischal[at]protonmail.com</li>
-                <li><a href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
             </ul>
         </div>
     </section>
@@ -59,18 +58,48 @@
                                 <ul class="lr-panel__list">
                                     <li>C &amp; C++</li>
                                     <li>Embedded systems and IoT</li>
+                                    <li>RTOS, FreeRTOS, ESP32 &amp; ESP-IDF</li>
+                                    <li>Bootloaders, secure boot &amp; OTA updates</li>
+                                    <li>BLE, Matter, Homey, SmartThings, LoRa &amp; LoRaWAN</li>
+                                    <li>Sensors &amp; sensor physics</li>
                                     <li>Qt &amp; QML</li>
-                                    <li>Testing and Automation</li>
-                                    <li>Deployment</li>
-                                    <li>Linux &amp; Yocto Project</li>
+                                    <li>Mobile apps</li>
+                                    <li>Simplicity Studio</li>
+                                    <li>Testing and Automation: replaced a slow, manual BLE and OTA test bench in a mobile app with an ESP32 tester that gives green/red results, makes OTA pushes simple for non-technical colleagues and lets testers add or remove tests to fit their needs</li>
+                                    <li>Git &amp; Deployment</li>
+                                    <li>Cyber Resilience Act security preparation</li>
+                                    <li>Product compliance data (RoHS, REACH, CAS)</li>
+                                    <li>Data extraction and automation (PDF, BOM, Excel)</li>
+                                    <li>Statistics &amp; basic machine learning</li>
+                                    <li>Data visualisation</li>
+                                    <li>Optimisation (MILP &amp; MPC)</li>
+                                    <li>Web and end-user app design</li>
                                 </ul>
                                 <p class="lr-panel__summary lr-panel__summary--next">Things I am currently learning and doing through projects</p>
                                 <ul class="lr-panel__list">
                                     <li>Product design</li>
-                                    <li>Smart Jump Rope</li>
-                                    <li>International Sensor Development</li>
+                                    <li>Matter smart-home protocol</li>
+                                    <li>Rust</li>
                                     <li>Full Stack development</li>
                                 </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="o1" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Ongoing / Thesis</span></div>
+                            <h3 class="lr-panel__title">Bachelor's Thesis – Minimising Household Electricity Bills</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">Mixed-integer optimisation (MILP) with rolling-horizon model-predictive control (MPC), using spot prices, tariffs, weather, solar and meter data to schedule household heating, water boiler and EV charging. 2027</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="lr-panel" data-lr-panel data-key="o2" aria-hidden="true">
+                        <div class="lr-panel__body">
+                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Ongoing</span></div>
+                            <h3 class="lr-panel__title">Household Electricity Planner – Web App</h3>
+                            <div class="lr-panel__detail">
+                                <p class="lr-panel__summary">A substantial Python application (FastAPI web app plus command line, about 15,000 lines with tests) built for the thesis. It plans heating, the water boiler and EV charging at the lowest cost with a MILP re-solved on a rolling horizon (MPC), fed by live spot prices, weather, solar yield, tariff and car-profile data through separate data adapters. It also runs buying what-ifs for solar, battery or EV, and an offline evaluation. It is still a work in progress: the household load shape is a placeholder and live meter data is not used yet.</p>
                             </div>
                         </div>
                     </article>
@@ -80,8 +109,8 @@
                             <h3 class="lr-panel__title">International Sensor Development</h3>
                             <div class="lr-panel__detail">
                                 <p class="lr-panel__summary">Device integration, validation &amp; Robot Framework test automation</p>
+                                <p class="lr-panel__summary">ESP-IDF firmware in C++ (about 2,300 lines). A multi-sensor air-quality node that sends its readings over LoRaWAN (a Seeed Grove LoRa-E5 module). It builds for ESP32-S3, C3 and C6 (S3 is the configured default).</p>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                     <article class="lr-panel" data-lr-panel data-key="w2" aria-hidden="true">
@@ -90,88 +119,87 @@
                             <h3 class="lr-panel__title">Smart Jump Rope – Health Tech Product</h3>
                             <div class="lr-panel__detail">
                                 <p class="lr-panel__summary">End-to-end IoT fitness product: firmware, sensors &amp; system design</p>
+                                <p class="lr-panel__summary">ESP32-C6 training device that counts jumps (MPU6050), measures heart rate and SpO2 (MAX30102), shows live stats on an SSD1306 OLED and streams workouts over BLE to a Web Bluetooth dashboard (Node.js + Express, SQLite workout history per user). ESP-IDF firmware in C++ with FreeRTOS tasks; my fork also adds a MicroPython firmware port and a Flask server.</p>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/amaan-11/smartjumprope" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                     <article class="lr-panel" data-lr-panel data-key="w3" aria-hidden="true">
                         <div class="lr-panel__body">
                             <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Embedded Greenhouse Controller (FreeRTOS)</h3>
+                            <h3 class="lr-panel__title">Embedded Projects [School] &amp; Hackathon Work</h3>
                             <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Ventilation &amp; CO₂ control with Modbus, cloud and local config on Pico</p>
+                                <p class="lr-panel__summary">Embedded and health-tech projects built during my studies</p>
+                                <ul class="lr-panel__list">
+                                    <li>Embedded greenhouse controller (FreeRTOS): ventilation &amp; CO₂ control with Modbus, cloud and local config on Pico</li>
+                                    <li>Garage door &amp; pill dispenser systems: local and remote control, reliability focused</li>
+                                    <li>Heart rate monitoring device: embedded heart-rate acquisition, signal processing &amp; cloud analysis</li>
+                                    <li>Metropolia Health Tech Hackathon: solo smart fridge and calorie tracker using vision, speech and a nutrition database, 2nd place overall</li>
+                                </ul>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313/GreenHouseProject" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                     <article class="lr-panel" data-lr-panel data-key="w4" aria-hidden="true">
                         <div class="lr-panel__body">
                             <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Machine Learning &amp; Data Analysis</h3>
+                            <h3 class="lr-panel__title">Python, Data Analytics &amp; Machine Learning [School]</h3>
                             <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Statistical analysis, probability, image classification &amp; market trends</p>
+                                <p class="lr-panel__summary">Python coursework from data handling to neural networks, and the groundwork for my health-tech and thesis projects</p>
+                                <ul class="lr-panel__list">
+                                    <li>Data analytics and statistics: DataFrames, statistical methods, probability distributions, relationships between variables, data visualisation</li>
+                                    <li>Machine learning: regression and classification, perceptrons, multi-layer networks and back-propagation, handwritten character recognition, implemented in Python without deep-learning frameworks</li>
+                                    <li>Data structures and algorithms: lists, stacks and queues, trees, hashing, graphs, heaps, searching, sorting and algorithm design techniques</li>
+                                </ul>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                     <article class="lr-panel" data-lr-panel data-key="w5" aria-hidden="true">
                         <div class="lr-panel__body">
                             <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Linux Servers &amp; Databases</h3>
+                            <h3 class="lr-panel__title">Qt: C++, QML &amp; Embedded UIs [School]</h3>
                             <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Linux environments, server configuration &amp; database-backed apps</p>
+                                <p class="lr-panel__summary">Qt Intermediate (5 cr) and Qt Quick/QML coursework: connecting QML user interfaces to a C++ backend, with the Qt modules for embedded applications</p>
+                                <ul class="lr-panel__list">
+                                    <li>Qt object model: QObjects, meta-object and meta-type systems, signals and slots, properties, custom types</li>
+                                    <li>C++ and QML: exposing properties and objects, type registration, C++ models in QML, QML performance profiling</li>
+                                    <li>Core classes, file handling, data streams, serialization and JSON parsing</li>
+                                    <li>Database programming: connections, SQL queries, query models, transactions</li>
+                                    <li>Networking: UDP and TCP sockets, HTTP with Network Access Manager</li>
+                                    <li>Unit testing with QtTest, multithreading with worker objects and runnables, debugging C++</li>
+                                    <li>Qt Quick UIs in QML: Qt Creator, CMake, positioners and layouts, Qt Quick Controls</li>
+                                    <li>Tools: Qt Design Studio and Qt for MCUs</li>
+                                </ul>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
-                        </div>
-                    </article>
-                    <article class="lr-panel" data-lr-panel data-key="w6" aria-hidden="true">
-                        <div class="lr-panel__body">
-                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Lentäen Karkuteillä – Web Game</h3>
-                            <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Full-stack web game evolved from a terminal app, airport database logic</p>
-                            </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Hetahar/Projekti2" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                     <article class="lr-panel" data-lr-panel data-key="w7" aria-hidden="true">
                         <div class="lr-panel__body">
                             <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Garage Door &amp; Pill Dispenser Systems</h3>
+                            <h3 class="lr-panel__title">Innovation Project [Metropolia UAS + Legrand Finland]</h3>
                             <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Embedded systems with local and remote control, reliability focused</p>
+                                <p class="lr-panel__summary">Bridging a BLE EV Charger to Matter &amp; SmartThings: made an existing Bluetooth Low Energy EV charger controllable through Matter and the SmartThings app without changing the charger's hardware or firmware</p>
+                                <ul class="lr-panel__list">
+                                    <li>ESP32-S3 bridge on ESP-IDF: a Bluetooth central towards the charger and a Matter device towards the home network, translating in both directions</li>
+                                    <li>Mapped the charger to the Matter data model: standard Energy EVSE cluster plus a manufacturer-specific cluster for identity, health, diagnostics, installer settings, pricing and session cost</li>
+                                    <li>Custom SmartThings Edge driver (Lua), kept in step with the firmware and the cluster definition</li>
+                                    <li>Solved BLE report bundling, silent connection loss, scheduling mismatches and session cost tracking</li>
+                                    <li>Repeated the approach for a Bluetooth floor thermostat as a contrast case</li>
+                                </ul>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313/GarageDoorProject" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                     <article class="lr-panel" data-lr-panel data-key="w8" aria-hidden="true">
                         <div class="lr-panel__body">
                             <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Metropolia Health Tech Hackathon</h3>
+                            <h3 class="lr-panel__title">BLE &amp; OTA Test Bench</h3>
                             <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Solo health tech project under time constraints — 2nd place overall</p>
+                                <p class="lr-panel__summary">Replaced a slow, manual test bench in a mobile app with an ESP32-S3 tester</p>
+                                <ul class="lr-panel__list">
+                                    <li>Before: BLE and OTA testing done by hand through a mobile app, slow and clumsy</li>
+                                    <li>After: an ESP-IDF tester that runs a green/red check on everything or on selected features</li>
+                                    <li>OTA pushing made simple enough for non-technical colleagues</li>
+                                    <li>Customisable test suite: testers can add or remove individual tests to fit their needs</li>
+                                </ul>
                             </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313/HealthTechHackathon" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
-                        </div>
-                    </article>
-                    <article class="lr-panel" data-lr-panel data-key="w9" aria-hidden="true">
-                        <div class="lr-panel__body">
-                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Heart Rate Monitoring Device</h3>
-                            <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Embedded heart-rate acquisition, signal processing &amp; cloud analysis</p>
-                            </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
-                        </div>
-                    </article>
-                    <article class="lr-panel" data-lr-panel data-key="w10" aria-hidden="true">
-                        <div class="lr-panel__body">
-                            <div class="lr-panel__tags"><span class="lr-tag lr-tag--solid">Selected work</span></div>
-                            <h3 class="lr-panel__title">Robotics Project – Control &amp; Assembly</h3>
-                            <div class="lr-panel__detail">
-                                <p class="lr-panel__summary">Robot assembly, soldering and embedded control with PS4 controller</p>
-                            </div>
-                            <div class="lr-panel__links"><a class="lr-link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub <svg width="6" height="6" viewBox="0 0 6 6" fill="none" aria-hidden="true"><path d="M1 5L5 1M1.6 1H5v3.4" stroke="currentColor" stroke-width="1"/></svg></a></div>
                         </div>
                     </article>
                 </div>
@@ -188,8 +216,30 @@
                                 </span>
                             </button>
                         </li>
+                        <li class="lr-item" data-lr-item data-key="o1">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Ongoing / Thesis</span>
+                                <span class="lr-item__title">Bachelor's Thesis – Minimising Household Electricity Bills</span>
+                                <span class="lr-item__summary">MILP and rolling-horizon MPC scheduling from prices, tariffs, weather, solar and meter data. 2027</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="lr-item" data-lr-item data-key="o2">
+                            <button type="button" class="lr-item__link">
+                                <span class="lr-item__meta">Ongoing</span>
+                                <span class="lr-item__title">Household Electricity Planner – Web App</span>
+                                <span class="lr-item__summary">FastAPI app with MILP/MPC planning, data adapters and buying what-ifs (work in progress)</span>
+                                <span class="lr-item__arrow" aria-hidden="true">
+                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                            </button>
+                        </li>
                         <li class="lr-item" data-lr-item data-key="w1">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
                                 <span class="lr-item__title">International Sensor Development</span>
                                 <span class="lr-item__summary">Device integration, validation &amp; Robot Framework test automation</span>
@@ -197,10 +247,10 @@
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
+                            </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w2">
-                            <a class="lr-item__link" href="https://github.com/amaan-11/smartjumprope" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
                                 <span class="lr-item__title">Smart Jump Rope – Health Tech Product</span>
                                 <span class="lr-item__summary">End-to-end IoT fitness product: firmware, sensors &amp; system design</span>
@@ -208,95 +258,62 @@
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
+                            </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w3">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313/GreenHouseProject" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Embedded Greenhouse Controller (FreeRTOS)</span>
-                                <span class="lr-item__summary">Ventilation &amp; CO₂ control with Modbus, cloud and local config on Pico</span>
+                                <span class="lr-item__title">Embedded Projects [School] &amp; Hackathon Work</span>
+                                <span class="lr-item__summary">Greenhouse controller, garage door &amp; pill dispenser, heart rate monitor and the 2nd-place health tech hackathon</span>
                                 <span class="lr-item__arrow" aria-hidden="true">
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
+                            </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w4">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Machine Learning &amp; Data Analysis</span>
-                                <span class="lr-item__summary">Statistical analysis, probability, image classification &amp; market trends</span>
+                                <span class="lr-item__title">Python, Data Analytics &amp; Machine Learning [School]</span>
+                                <span class="lr-item__summary">Statistics, neural networks without frameworks, data structures and algorithms</span>
                                 <span class="lr-item__arrow" aria-hidden="true">
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
+                            </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w5">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Linux Servers &amp; Databases</span>
-                                <span class="lr-item__summary">Linux environments, server configuration &amp; database-backed apps</span>
+                                <span class="lr-item__title">Qt: C++, QML &amp; Embedded UIs [School]</span>
+                                <span class="lr-item__summary">QML user interfaces connected to a C++ backend, networking, databases and QtTest</span>
                                 <span class="lr-item__arrow" aria-hidden="true">
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w6">
-                            <a class="lr-item__link" href="https://github.com/Hetahar/Projekti2" target="_blank" rel="noopener noreferrer">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Lentäen Karkuteillä – Web Game</span>
-                                <span class="lr-item__summary">Full-stack web game evolved from a terminal app, airport database logic</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </a>
+                            </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w7">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313/GarageDoorProject" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Garage Door &amp; Pill Dispenser Systems</span>
-                                <span class="lr-item__summary">Embedded systems with local and remote control, reliability focused</span>
+                                <span class="lr-item__title">Innovation Project [Metropolia UAS + Legrand Finland]</span>
+                                <span class="lr-item__summary">ESP32-S3 bridge, custom Matter cluster and SmartThings Edge driver</span>
                                 <span class="lr-item__arrow" aria-hidden="true">
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
+                            </button>
                         </li>
                         <li class="lr-item" data-lr-item data-key="w8">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313/HealthTechHackathon" target="_blank" rel="noopener noreferrer">
+                            <button type="button" class="lr-item__link">
                                 <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Metropolia Health Tech Hackathon</span>
-                                <span class="lr-item__summary">Solo health tech project under time constraints — 2nd place overall</span>
+                                <span class="lr-item__title">BLE &amp; OTA Test Bench</span>
+                                <span class="lr-item__summary">ESP32-S3 tester with green/red results and simple OTA pushes</span>
                                 <span class="lr-item__arrow" aria-hidden="true">
                                     <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                     <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
                                 </span>
-                            </a>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w9">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Heart Rate Monitoring Device</span>
-                                <span class="lr-item__summary">Embedded heart-rate acquisition, signal processing &amp; cloud analysis</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </a>
-                        </li>
-                        <li class="lr-item" data-lr-item data-key="w10">
-                            <a class="lr-item__link" href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">
-                                <span class="lr-item__meta">Selected work</span>
-                                <span class="lr-item__title">Robotics Project – Control &amp; Assembly</span>
-                                <span class="lr-item__summary">Robot assembly, soldering and embedded control with PS4 controller</span>
-                                <span class="lr-item__arrow" aria-hidden="true">
-                                    <svg class="lr-arrow lr-arrow--active" width="12" height="11" viewBox="0 0 12 11" fill="none"><path d="M0.560019 5.01469H10.4595M6.00474 9.46946L10.4595 5.01469L6.00474 0.559916" stroke="currentColor" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                    <svg class="lr-arrow lr-arrow--idle" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.08337 9.91659L9.91671 4.08325M9.91671 9.33325V4.08325H4.66671" stroke="currentColor" stroke-width="0.933333" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                            </a>
+                            </button>
                         </li>
                     </ul>
                 </div>
@@ -305,13 +322,6 @@
     </section>
 </main>
 
-<footer class="footer">
-    <div class="footer__inner">
-        <span>Bachelors, Metropolia University of Applied Sciences 2027</span>
-        <span>G.Nischal[@]protonmail.com</span>
-        <a href="https://github.com/Nischal1313" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    </div>
-</footer>
 
 <script>
     (function () {
